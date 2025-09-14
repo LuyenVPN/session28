@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function displayNumber(callback, delay) {
+            let num = 0;
+            function printNext() {
+                callback(num++);
+                setTimeout(printNext, delay);
+            }
+            printNext();
+        }
+        function callbackDisplay(num) {
+             document.write("Number: " + num + "<br>");
+        }
+        displayNumber(callbackDisplay, 1000);
+
+
+    </script>
+</body>
+
+</html>

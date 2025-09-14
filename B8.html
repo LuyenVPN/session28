@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function myFilter(arr,searchValue,callback){
+            let result = []
+            for(let i=0; i<arr.length ; i++){
+                if(arr[i] === searchValue){
+                    result.push(arr[i])
+                }
+            }
+            callback(result,arr)
+        }
+        function printArr(value, arr){
+            document.write(`arr=[${value}] <br>`);
+        }
+        let array = [1,2,2,3,4,5]
+        myFilter(array,2,printArr)
+        myFilter(array,10,printArr)
+    </script>
+</body>
+</html>
